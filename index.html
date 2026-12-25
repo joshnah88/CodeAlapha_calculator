@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Image Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Image Gallery</h1>
+    <nav id="categories" aria-label="Categories">
+      <button data-category="all" class="active" aria-pressed="true">All</button>
+      <button data-category="nature" aria-pressed="false">Nature</button>
+      <button data-category="city" aria-pressed="false">City</button>
+      <button data-category="animals" aria-pressed="false">Animals</button>
+    </nav>
+  </header>
+
+  <main id="gallery"></main>
+
+  <dialog id="lightbox" aria-label="Image viewer">
+    <button id="close" aria-label="Close">&times;</button>
+    <button id="prev" aria-label="Previous image">&#8249;</button>
+    <figure>
+      <img id="large" src="" alt="">
+      <figcaption id="caption"></figcaption>
+    </figure>
+    <button id="next" aria-label="Next image">&#8250;</button>
+    <label class="effects">Filter
+      <select id="effect">
+        <option value="none">Original</option>
+        <option value="grayscale(1)">Grayscale</option>
+        <option value="sepia(0.8)">Sepia</option>
+        <option value="saturate(1.8)">Vivid</option>
+        <option value="contrast(1.4)">High contrast</option>
+      </select>
+    </label>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
