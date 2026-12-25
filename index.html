@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="calculator">
+    <div class="display" aria-live="polite">
+      <div id="expression">0</div>
+      <div id="result"></div>
+    </div>
+    <div class="keys">
+      <button class="clear wide" data-key="Escape">C</button>
+      <button class="clear" data-key="Backspace" aria-label="Delete">⌫</button>
+      <button class="op" data-key="/">÷</button>
+      <button data-key="7">7</button>
+      <button data-key="8">8</button>
+      <button data-key="9">9</button>
+      <button class="op" data-key="*">×</button>
+      <button data-key="4">4</button>
+      <button data-key="5">5</button>
+      <button data-key="6">6</button>
+      <button class="op" data-key="-">−</button>
+      <button data-key="1">1</button>
+      <button data-key="2">2</button>
+      <button data-key="3">3</button>
+      <button class="op" data-key="+">+</button>
+      <button class="wide" data-key="0">0</button>
+      <button data-key=".">.</button>
+      <button class="equals" data-key="Enter">=</button>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
